@@ -142,7 +142,7 @@ if ($keyword !== '') {
 <body>
     <div class="container">
         <h1>Bookstore Online <span class="badge">v1</span></h1>
-        <p>Website PHP Bookstore được deploy tự động bằng GitHub Actions CI/CD. V2</p>
+        <p>Website PHP Bookstore được deploy tự động bằng GitHub Actions CI/CD. V3</p>
 
         <form method="GET">
             <input type="text" name="q" placeholder="Tìm theo tên sách, tác giả hoặc thể loại..."
